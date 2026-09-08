@@ -1,23 +1,27 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Dhruv%20Karanwal&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Dhruv%20Karanwal&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
 </p>
 
 <h1 align="center">Hi 👋 I'm Dhruv Karanwal</h1>
-<h3 align="center">AI & Software Developer | C++ • Python • Flutter</h3>
+
+<h3 align="center">
+AI/ML & Software Developer | C++ • Python • Flutter
+</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=500&lines=CSE+(AI)+Student+@+VIT+Pune;AI+%7C+ML+%7C+Software+Developer;Building+Real+World+Applications;Learning+DSA+in+C%2B%2B;Exploring+Scalable+Systems"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=CSE+(AI)+Student+%40+VIT+Pune;AI+%7C+ML+%7C+Software+Development;Building+Real-World+Products;Flutter+%7C+Firebase+%7C+Python;Exploring+AI%2C+AR%2FVR+%26+Scalable+Systems"/>
 </p>
 
 ---
 
 # 🚀 About Me
 
-🎓 B.Tech **CSE (Artificial Intelligence)** student at **VIT Pune**
-💻 Passionate about **Software Development, AI/ML, and Intelligent Systems**
-🧠 Love building **real-world problem solving applications**
-👨‍💻 Member of **IEEE App Project Team – VIT Pune**
-📈 Currently learning **DSA in C++ and scalable system development**
+🎓 Third-year B.Tech **CSE (Artificial Intelligence)** student at **VIT Pune** with a CGPA of **8.84**  
+💻 Interested in **AI/ML, Software Development, Mobile Applications, and AR/VR**  
+🧠 Building **real-world products** across AI, mobile, web, and immersive technologies  
+🏆 **National Hackathon Winner** with Sahyog, an AI-powered disaster relief platform  
+👨‍💻 **Secretary, IEEE Student Branch VIT Pune**  
+🚀 Co-founder of **Aletrix**, building AR solutions for businesses
 
 ---
 
@@ -26,100 +30,136 @@
 ### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,python,sql,dart"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,sql,dart"/>
 </p>
 
-### ⚙️ Frameworks & Libraries
+### ⚙️ Technologies & Frameworks
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,flask"/>
+  <img src="https://skillicons.dev/icons?i=flutter,flask,opencv"/>
 </p>
+
+**AI/ML:** XGBoost • FAISS • Sentence Transformers • LangChain  
+**AR/VR:** Unity • AR Foundation • ARCore  
+**Data & Document AI:** OCR • RAG • Vector Search • BM25 • CLIP
 
 ### 🛠 Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,firebase,vscode"/>
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,vscode,androidstudio,aws"/>
 </p>
+
+**Tools:** Jupyter Notebook • Google Colab • Vercel  
+**Databases:** Firebase Firestore • MySQL
 
 ---
 
 # 🚀 Featured Projects
 
-## 🌍 Sahyog – Disaster Relief Platform
+## 🌍 Sahyog – AI Disaster Relief Platform
 
-Flutter • Python • AI/ML • Liquid Galaxy
+**AI/ML • Python • Google Liquid Galaxy • KML**
 
-* Disaster relief platform for locating shelters, hospitals, and emergency resources
-* Real-time **location-based emergency resource discovery**
-* Integrated **Liquid Galaxy geospatial visualization**
-* AI system to match users with nearby relief services
-
----
-
-## 🚇 AI Metro Document Assistant
-
-Python • NLP
-
-* AI chatbot that retrieves metro service information from operational documents
-* Implemented **document scanning and text extraction**
-* NLP-powered **query answering system**
+- Built a tri-app disaster response system with **AI-based SOS prioritization** using risk severity, population density, and resource availability.
+- Developed intelligent prioritization to rank emergency requests for faster response.
+- Integrated **Google Liquid Galaxy** for immersive geospatial visualization of disaster zones.
+- Designed custom **KML overlays** to visualize affected areas and response information.
 
 ---
 
-## 🐅 Bandhavgarh Safari Booking System
+## 📊 AI-Powered Pre-Delinquency Intervention Engine
 
-Flutter • Firebase
+**Python • Machine Learning • XGBoost • Gradient Boosting**
 
-* Clerk-based safari reservation system
-* **First-come-first-serve booking logic**
-* Firebase-powered **real-time booking data management**
+- Predicted loan default probability **2–4 weeks in advance** using 30+ behavioral signals and rolling 7/14/30-day trends.
+- Built a **Risk Fusion Engine** combining Gradient Boosting and XGBoost predictions.
+- Generated a **Financial Stress Index** to classify customers into Low, Medium, High, and Critical risk tiers.
 
 ---
 
-## 📊 Stock Market Volatility Prediction
+## 🐅 Bandhavgarh Safari Booking Platform
 
-Machine Learning • Python
+**Flutter • Firebase • Firestore**
 
-* Predicts stock volatility using **technical indicators**
-* ML-based financial forecasting system
+- Developed a booking platform for **visitor registration and safari reservation management**.
+- Implemented **FCFS booking and automated slot allocation**.
+- Built backend logic and database structures for visitor, booking, and roster management.
+- Integrated Firebase for **real-time synchronization** and booking workflows.
+
+---
+
+## 🪴 The Potting Studio – Multi-Portal Platform
+
+**React • Firebase • JavaScript**
+
+- Developed a multi-portal platform for customers, Green Saathi workforce, and administrators.
+- Integrated **Firebase Authentication, Firestore, Storage, memberships, and real-time gardening care chat** with image sharing.
+- Built responsive UI and role-based admin workflows with QA and security testing.
+- Streamlined customer, service, and workforce workflows through centralized dashboards.
+
+---
+
+# 💼 Experience & Leadership
+
+### 👨‍💻 Full-Stack Developer Intern — The Potting Studio
+
+Worked on a production-oriented React and Firebase platform covering customer, workforce, booking, service, and administrative workflows.
+
+### 📱 App Developer — Bandhavgarh Tiger Reserve
+
+Developed and maintained a Flutter-based safari booking and management platform with Firebase integration, FCFS booking, and automated slot allocation.
+
+### 👨‍💼 Secretary — IEEE Student Branch, VIT Pune
+
+Leading coordination and execution of IEEE technical initiatives, managing ExecCom communication, task allocation, and event operations.
 
 ---
 
 # 🏆 Achievements
 
-🏅 **Patent Published**
-Gen-AI Powered Healthcare Assistant for Chronic Disease Prediction
-(Intellectual Property India – 2026)
+🏅 **National Hackathon Winner**  
+Developed Sahyog, an AI-powered multi-disaster relief and response platform integrated with Google Liquid Galaxy.
 
-🎤 Organized **LLM Workshop for 200+ students**
+📜 **Patent Published**  
+*Gen-AI Powered Healthcare Assistant for Chronic Disease Prediction and Medical Support*  
+Intellectual Property India — 2026
 
-👨‍💻 **IEEE Student Branch – App Project Team**
+🎤 **Workshop Organizer**  
+Organized a multi-day **LLM workshop for 200+ students**.
 
-🏫 **Department Representative (First Year)**
-Led coordination for **1000+ students**
+👨‍💻 **IEEE APP Project Team Member**  
+Contributed to Flutter and Firebase-based application development through hands-on technical projects.
 
 ---
 
 # 📚 Currently Learning
 
-* Data Structures & Algorithms in **C++**
-* **Machine Learning systems**
-* **Backend development**
-* **System Design fundamentals**
+- Data Structures & Algorithms in **C++**
+- **Machine Learning Systems**
+- **Backend Development**
+- **System Design Fundamentals**
+- **AR/VR Application Development**
 
 ---
 
 # 🌐 Connect With Me
 
-📧 Email: [dhruvkaranwal123@gmail.com](mailto:dhruvkaranwal123@gmail.com)
-🎓 College Email: [dhruv.karanwal24@vit.edu](mailto:dhruv.karanwal24@vit.edu)
+<p align="center">
+  <a href="mailto:dhruvkaranwal123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Dhruv%20Karanwal-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-💼 LinkedIn
-https://www.linkedin.com/in/dhruv-karanwal
+  <a href="https://www.linkedin.com/in/dhruv-karanwal">
+    <img src="https://img.shields.io/badge/LinkedIn-Dhruv%20Karanwal-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-🐙 GitHub
-https://github.com/dhruv-karanwal
+  <a href="https://github.com/dhruv-karanwal">
+    <img src="https://img.shields.io/badge/GitHub-dhruv--karanwal-black?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ *Always excited to collaborate on innovative projects and build impactful technology.*
+<p align="center">
+  ⭐ <i>Building, learning, and turning ideas into real-world products.</i>
+</p>
