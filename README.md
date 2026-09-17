@@ -21,7 +21,7 @@ AI/ML & Software Developer | C++ • Python • Flutter
 🧠 Building **real-world products** across AI, mobile, web, and immersive technologies  
 🏆 **National Hackathon Winner** with Sahyog, an AI-powered disaster relief platform  
 👨‍💻 **Secretary, IEEE Student Branch VIT Pune**  
-🚀 Co-founder of **Aletrix**, building AR solutions for businesses
+
 
 ---
 
