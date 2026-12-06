@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋 I'm Dhruv Karanwal</h1>
 
 <h3 align="center">
-AI/ML & App Developer | Co-founder @ Aletrix | C++ • Python • Flutter
+AI/ML & App Developer | C++ • Python • Flutter
 </h3>
 
 <p align="center">
