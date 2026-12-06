@@ -5,11 +5,11 @@
 <h1 align="center">Hi 👋 I'm Dhruv Karanwal</h1>
 
 <h3 align="center">
-AI/ML & Software Developer | C++ • Python • Flutter
+AI/ML & App Developer | Co-founder @ Aletrix | C++ • Python • Flutter
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=CSE+(AI)+Student+%40+VIT+Pune;AI+%7C+ML+%7C+Software+Development;Building+Real-World+Products;Flutter+%7C+Firebase+%7C+Python;Exploring+AI%2C+AR%2FVR+%26+Scalable+Systems"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=CSE+(AI)+Student+%40+VIT+Pune;AI+%7C+ML+%7C+Software+Development;Co-founder+%40+Aletrix+(AR+Solutions);Building+Real-World+Products;Flutter+%7C+Firebase+%7C+Python;Exploring+AI%2C+AR%2FVR+%26+Scalable+Systems"/>
 </p>
 
 ---
@@ -20,7 +20,9 @@ AI/ML & Software Developer | C++ • Python • Flutter
 💻 Interested in **AI/ML, Software Development, Mobile Applications, and AR/VR**  
 🧠 Building **real-world products** across AI, mobile, web, and immersive technologies  
 🏆 **National Hackathon Winner** with Sahyog, an AI-powered disaster relief platform  
-👨‍💻 **Secretary, IEEE Student Branch VIT Pune**  
+🚀 **Co-founder of Aletrix**, building custom AR solutions for businesses  
+📜 **Patent published**: Gen-AI healthcare assistant for chronic disease prediction  
+👨‍💻 **Joint Secretary, IEEE Student Branch VIT Pune**  
 
 
 ---
@@ -56,9 +58,19 @@ AI/ML & Software Developer | C++ • Python • Flutter
 
 # 🚀 Featured Projects
 
-## 🌍 Sahyog – AI Disaster Relief Platform
+## 🕶️ Aletrix – AR Solutions for Businesses
 
-**AI/ML • Python • Google Liquid Galaxy • KML**
+**Augmented Reality • App Development • Backend Integration** · *May 2026 – Present*
+
+- Co-founded **Aletrix**, a startup building customized **Augmented Reality (AR)** solutions for businesses.
+- Leading AR application development, product architecture, and backend integration, turning client requirements into scalable solutions.
+- Contributing to product planning and technical strategy for immersive business applications.
+
+---
+
+## 🌍 [Sahyog – AI Disaster Relief Platform](https://github.com/dhruv-karanwal/Sahyogg)
+
+**AI/ML • Python • Google Liquid Galaxy • KML** · *Nov 2025 – May 2026* · 🏆 *National Hackathon Winner*
 
 - Built a tri-app disaster response system with **AI-based SOS prioritization** using risk severity, population density, and resource availability.
 - Developed intelligent prioritization to rank emergency requests for faster response.
@@ -69,7 +81,7 @@ AI/ML & Software Developer | C++ • Python • Flutter
 
 ## 📊 AI-Powered Pre-Delinquency Intervention Engine
 
-**Python • Machine Learning • XGBoost • Gradient Boosting**
+**Python • Machine Learning • XGBoost • Gradient Boosting** · *Feb 2026 – Mar 2026*
 
 - Predicted loan default probability **2–4 weeks in advance** using 30+ behavioral signals and rolling 7/14/30-day trends.
 - Built a **Risk Fusion Engine** combining Gradient Boosting and XGBoost predictions.
@@ -79,7 +91,7 @@ AI/ML & Software Developer | C++ • Python • Flutter
 
 ## 🐅 Bandhavgarh Safari Booking Platform
 
-**Flutter • Firebase • Firestore**
+**Flutter • Firebase • Firestore** · *Dec 2025 – May 2026*
 
 - Developed a booking platform for **visitor registration and safari reservation management**.
 - Implemented **FCFS booking and automated slot allocation**.
@@ -105,13 +117,19 @@ AI/ML & Software Developer | C++ • Python • Flutter
 
 Worked on a production-oriented React and Firebase platform covering customer, workforce, booking, service, and administrative workflows.
 
-### 📱 App Developer — Bandhavgarh Tiger Reserve
+### 🚀 Co-founder & AR/App Developer — Aletrix · *May 2026 – Present*
 
-Developed and maintained a Flutter-based safari booking and management platform with Firebase integration, FCFS booking, and automated slot allocation.
+Co-founded an AR startup; leading AR app development, product architecture, backend integration, and technical strategy.
 
-### 👨‍💼 Secretary — IEEE Student Branch, VIT Pune
+### 📱 App Developer Intern — Bandhavgarh Tiger Reserve · *Dec 2025 – May 2026*
+
+Developed a Flutter-based safari booking and management platform with Firebase integration, FCFS booking, and automated slot allocation.
+
+### 👨‍💼 Joint Secretary — IEEE Student Branch, VIT Pune · *June 2026 – Present*
 
 Leading coordination and execution of IEEE technical initiatives, managing ExecCom communication, task allocation, and event operations.
+
+### 🎓 Department Representative — Vishwakarma Institute of Technology, Pune · *Jan 2025 – June 2025*
 
 ---
 
@@ -122,7 +140,7 @@ Developed Sahyog, an AI-powered multi-disaster relief and response platform inte
 
 📜 **Patent Published**  
 *Gen-AI Powered Healthcare Assistant for Chronic Disease Prediction and Medical Support*  
-Intellectual Property India — 2026
+Intellectual Property India — 2026 (Application No: 202521113739)
 
 🎤 **Workshop Organizer**  
 Organized a multi-day **LLM workshop for 200+ students**.
