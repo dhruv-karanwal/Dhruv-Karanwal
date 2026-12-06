@@ -58,14 +58,6 @@ AI/ML & App Developer | Co-founder @ Aletrix | C++ • Python • Flutter
 
 # 🚀 Featured Projects
 
-## 🕶️ Aletrix – AR Solutions for Businesses
-
-**Augmented Reality • App Development • Backend Integration** · *May 2026 – Present*
-
-- Co-founded **Aletrix**, a startup building customized **Augmented Reality (AR)** solutions for businesses.
-- Leading AR application development, product architecture, and backend integration, turning client requirements into scalable solutions.
-- Contributing to product planning and technical strategy for immersive business applications.
-
 ---
 
 ## 🌍 [Sahyog – AI Disaster Relief Platform](https://github.com/dhruv-karanwal/Sahyogg)
