@@ -9,7 +9,7 @@ AI/ML & App Developer | C++ • Python • Flutter
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=CSE+(AI)+Student+%40+VIT+Pune;AI+%7C+ML+%7C+Software+Development;Co-founder+%40+Aletrix+(AR+Solutions);Building+Real-World+Products;Flutter+%7C+Firebase+%7C+Python;Exploring+AI%2C+AR%2FVR+%26+Scalable+Systems"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=CSE+(AI)+Student+%40+VIT+Pune;AI+%7C+ML+%7C+Software+Development;Building+Real-World+Products;Flutter+%7C+Firebase+%7C+Python;Exploring+AI%2C+AR%2FVR+%26+Scalable+Systems"/>
 </p>
 
 ---
@@ -19,8 +19,7 @@ AI/ML & App Developer | C++ • Python • Flutter
 🎓 Third-year B.Tech **CSE (Artificial Intelligence)** student at **VIT Pune** with a CGPA of **8.84**  
 💻 Interested in **AI/ML, Software Development, Mobile Applications, and AR/VR**  
 🧠 Building **real-world products** across AI, mobile, web, and immersive technologies  
-🏆 **National Hackathon Winner** with Sahyog, an AI-powered disaster relief platform  
-🚀 **Co-founder of Aletrix**, building custom AR solutions for businesses  
+🏆 **2X Hackathon Winner**   
 📜 **Patent published**: Gen-AI healthcare assistant for chronic disease prediction  
 👨‍💻 **Joint Secretary, IEEE Student Branch VIT Pune**  
 
